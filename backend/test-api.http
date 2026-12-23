@@ -1,0 +1,60 @@
+### Test backend
+GET http://localhost:5000/
+
+### Test database
+GET http://localhost:5000/db-test
+
+### Get all projects
+GET http://localhost:5000/api/projects
+
+### Create a project
+POST http://localhost:5000/api/projects
+Content-Type: application/json
+
+{
+    "name": "Employee Management System",
+    "description": "A sample project created through REST Client",
+    "created_by": 1
+}
+### Update a project
+PUT http://localhost:5000/api/projects/2
+Content-Type: application/json
+
+{
+    "name": "Employee Payroll Management System",
+    "description": "Manage employee payroll and records"
+}
+### Delete a project
+DELETE http://localhost:5000/api/projects/2
+### Get all tasks
+GET http://localhost:5000/api/tasks
+### Create a new task
+POST http://localhost:5000/api/tasks
+Content-Type: application/json
+
+{
+    "title": "Build Dashboard",
+    "description": "Create the project dashboard",
+    "project_id": 1,
+    "assigned_to": 1,
+    "priority": "High",
+    "status": "To Do",
+    "due_date": "2026-12-28"
+}
+### Update a task
+PUT http://localhost:5000/api/tasks/2
+Content-Type: application/json
+
+{
+    "title": "Build Dashboard",
+    "description": "Create the project dashboard",
+    "project_id": 1,
+    "assigned_to": 1,
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2026-12-28"
+}
+### Delete a task
+DELETE http://localhost:5000/api/tasks/2
+### Get all tasks
+GET http://localhost:5000/api/tasks
